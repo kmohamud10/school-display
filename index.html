@@ -719,6 +719,7 @@
         ],
         updates: [
           { ico:"cal", cls:"gold", t:"SES Family Information Night — Thu Dec 10, 6:00–7:30pm", p:"School of Environmental Studies campus — optional info night for 10th graders and parents (how SES works, 200 junior spots via district lottery)", who:"Eastview" },
+          { ico:"bus", cls:"gold", date:"2026-12-11", t:"SES tour — Fri Dec 11, during the school day", p:"District busing provided · tour slot assigned alphabetically by last name · a follow-up message Friday will have the bus details. Permission form must be completed by 11:59pm tonight (Thu Dec 10).", who:"Eastview" },
           { ico:"check", cls:"", t:"Cafeteria incident — resolved", p:"Counselor Ms. Fisher apologized and spoke with the cafeteria staff supervisor, who will talk to her team.", who:"Eastview" },
           { ico:"check", cls:"", t:"Lunch: a 2nd entree is possible with money in her account", p:"Counselor Ms. Fisher wrote Dec 9, 2026: the first entree is free, and Ilhan can have a second entree (two slices) if she has money in her lunch account — add funds at PayPAMS if you want her to have that option. Fisher is also connecting Ilhan with her 5th-hour teacher and the lunch supervisor.", who:"Eastview" },
           { ico:"cross", cls:"red", t:"Pork allergy — special diet statement", p:"Eastview nurse Casey Gawler wrote Nov 24, 2026: if Ilhan's pork allergy is a medical allergy, download and return the District 196 special diet statement to the nurses and nutrition services. If it is a religious preference, no medical statement is needed.", who:"Eastview" },
@@ -727,8 +728,12 @@
           { ico:"cal", cls:"", t:"Winter Break coming up — no school Dec 23–Jan 1", p:"Eastview Weekly Announcements Dec 3, 2026: no school Dec 23–Jan 1 (Winter Break). Also no school Jan 8 (Data Analysis Day), Jan 18 (MLK Jr. Day) and Jan 22 (Staff Planning & Learning Day).", who:"Eastview" }
         ]
       };
-      /* Ilhan's own item for a given date (e.g. her no-school days), or null */
-      function ilhanDay(ds){ for(var ii=0;ii<ILHAN.updates.length;ii++){ if(ILHAN.updates[ii].date===ds) return ILHAN.updates[ii]; } return null; }
+      /* Ilhan's own NO-SCHOOL item for a given date (dated update carrying a
+         `reason`), or null. Dated updates without a reason are school-day
+         events (e.g. the SES tour), not days off. */
+      function ilhanDay(ds){ for(var ii=0;ii<ILHAN.updates.length;ii++){ if(ILHAN.updates[ii].date===ds && ILHAN.updates[ii].reason) return ILHAN.updates[ii]; } return null; }
+      /* Ilhan's own school-day event for a given date (dated, no reason), or null */
+      function ilhanEvent(ds){ for(var ei=0;ei<ILHAN.updates.length;ei++){ if(ILHAN.updates[ei].date===ds && !ILHAN.updates[ei].reason) return ILHAN.updates[ei]; } return null; }
 
       /* ---------- State + helpers ---------- */
       function pad(n){ return (n<10?"0":"")+n; }
@@ -862,9 +867,11 @@
            no-school item she gets the same NO SCHOOL format as the boys;
            on other days she keeps her bus / enrollment line. */
         var ilDay = ilhanDay(d.date);
+        var ilEv = ilhanEvent(d.date);
         var ci2=document.getElementById("chip-ilhan");
         if(ci2){
           if(ilDay){ ci2.textContent = "NO SCHOOL " + whenTxt + " · " + ilDay.reason; ci2.classList.add("off"); }
+          else if(ilEv){ ci2.textContent = "SES tour " + whenTxt + " · during the school day"; ci2.classList.remove("off"); }
           else { ci2.textContent = "Bus 7:03 AM · Enrollment in progress"; ci2.classList.remove("off"); }
         }
         /* Exception strip: only when someone is not going to school on the shown day.
@@ -917,14 +924,17 @@
         document.getElementById("d-title").textContent = d.dow + ", " + monthFull(d) + " " + d.num;
         /* Ilhan's line comes from her own Eastview data for this day */
         var dIl = ilhanDay(d.date);
-        document.getElementById("d-sub").textContent = d.status + " · " + d.sub + (dIl
+        var dIlEv = ilhanEvent(d.date);
+        document.getElementById("d-sub").textContent = d.status + " · " + d.sub + ((dIl || dIlEv)
           ? " · Oak Ridge items below are Aysar & Adam's · Ilhan's Eastview item is on her card"
           : " · Oak Ridge items below are Aysar & Adam's — Ilhan (Eastview) has no items this day");
         document.getElementById("d-aysar-line").textContent = d.aysar;
         document.getElementById("d-adam-line").textContent = d.adam;
         document.getElementById("d-ilhan-line").textContent = dIl
           ? "10th Grade · NO SCHOOL — " + dIl.reason + " · Eastview High School"
-          : "10th Grade · Bus 307 · pickup 7:03am · enrollment in progress · no Eastview items this day";
+          : (dIlEv
+            ? "10th Grade · SES tour today during the school day · district busing provided · tour slot assigned by last name · Eastview High School"
+            : "10th Grade · Bus 307 · pickup 7:03am · enrollment in progress · no Eastview items this day");
         document.getElementById("d-weather").innerHTML = weatherHTML(d, false);
         var ev="", i; for(i=0;i<d.events.length;i++){ ev+=rowHTML(d.events[i]); }
         document.getElementById("d-events").innerHTML = ev;
