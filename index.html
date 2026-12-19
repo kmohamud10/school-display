@@ -344,13 +344,13 @@
         <div class="status-banner is-school" id="status-banner" aria-label="Today at a glance">
           <div>
             <div class="sb-dayname" id="sb-dayname">Monday</div>
-            <div class="sb-date" id="sb-date">Dec 14</div>
+            <div class="sb-date" id="sb-date">Dec 21</div>
           </div>
           <div class="sb-status">
             <span class="sb-ico" id="sb-ico"></span>
             <span>
               <span class="sb-word" id="sb-word">School day</span>
-              <span class="sb-label" id="sb-label">Oak Ridge</span>
+              <span class="sb-label" id="sb-label"></span>
             </span>
           </div>
         </div>
@@ -358,7 +358,7 @@
         <div class="topbar">
           <div>
             <h1>Family School Dashboard</h1>
-            <div class="week">Mon Dec 14 – Fri Dec 18, 2026</div>
+            <div class="week">Mon Dec 21 – Fri Dec 25, 2026</div>
           </div>
           <div class="clock" aria-label="Current time">
             <div class="time" id="clock-time">--:--</div>
@@ -373,7 +373,7 @@
               <span class="big-ico" id="hero-ico"></span>
               <span>
                 <span class="h-status" id="hero-status">School day</span>
-                <span class="h-sub" id="hero-sub" style="display:block">Monday, December 14</span>
+                <span class="h-sub" id="hero-sub" style="display:block">Monday, December 21</span>
               </span>
             </div>
 
@@ -392,28 +392,28 @@
 
             <!-- Compact week strip -->
             <div>
-              <div class="strip-head"><h2>This week — Oak Ridge</h2><span>Tap a day to open it · dots show whose day it is</span></div>
+              <div class="strip-head"><h2>This week</h2><span>Tap a day to open it · dots show whose day it is</span></div>
               <div class="strip" id="week-strip" role="list" aria-label="Week at a glance" style="margin-top:8px"></div>
             </div>
 
-            <!-- Karate: Aysar & Adam — White Belt, Little Masters (ages 4–7), National Karate Apple Valley.
+            <!-- Karate: Aysar & Adam — White Belt, Little Masters, National Karate Apple Valley.
                  Weekly pattern from the official schedule (effective 8/31/2026): Mon 4:45 · Wed 5:15 · Thu 5:45 · Sat 9:45.
                  Each class day also appears in that day's detail view (see DAYS events). -->
             <div class="card karate" aria-label="Karate schedule for Aysar and Adam">
               <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10h20v4H2Z"/><path d="M12 10v4"/><path d="m9.5 14-1.7 6L12 17.2 16.2 20l-1.7-6"/></svg> Karate — White Belt <span class="k-tag">Little Masters · Aysar &amp; Adam</span></h2>
-              <div class="karate-sub">National Karate · Apple Valley · 15265 Galaxie Ave · both boys in the same class</div>
+              <div class="karate-sub">National Karate · Apple Valley · 15265 Galaxie Ave · Aysar &amp; Adam in the same class</div>
               <div class="karate-grid">
-                <div class="karate-day" data-date="2026-12-14"><div class="kd-dow">Monday</div><div class="kd-time">4:45 PM</div><div class="kd-date">Dec 14</div></div>
-                <div class="karate-day" data-date="2026-12-16"><div class="kd-dow">Wednesday</div><div class="kd-time">5:15 PM</div><div class="kd-date">Dec 16</div></div>
-                <div class="karate-day" data-date="2026-12-17"><div class="kd-dow">Thursday</div><div class="kd-time">5:45 PM</div><div class="kd-date">Dec 17</div></div>
-                <div class="karate-day" data-date="2026-12-19"><div class="kd-dow">Saturday</div><div class="kd-time">9:45 AM</div><div class="kd-date">Dec 19</div></div>
+                <div class="karate-day" data-date="2026-12-21"><div class="kd-dow">Monday</div><div class="kd-time">4:45 PM</div><div class="kd-date">Dec 21</div></div>
+                <div class="karate-day" data-date="2026-12-23"><div class="kd-dow">Wednesday</div><div class="kd-time">5:15 PM</div><div class="kd-date">Dec 23</div></div>
+                <div class="karate-day" data-date="2026-12-24"><div class="kd-dow">Thursday</div><div class="kd-time">5:45 PM</div><div class="kd-date">Dec 24</div></div>
+                <div class="karate-day" data-date="2026-12-26"><div class="kd-dow">Saturday</div><div class="kd-time">9:45 AM</div><div class="kd-date">Dec 26</div></div>
               </div>
-              <div class="karate-note">No White Belt class on Tuesday, Friday or Sunday.</div>
+              <div class="karate-note">Holiday week — confirm class is on before going Wed/Thu/Sat. No White Belt class on Tuesday, Friday or Sunday.</div>
             </div>
 
             <!-- Gear -->
             <div class="card gear">
-              <h2>🧥 Recess gear — Aysar &amp; Adam <span class="cold" id="gear-cold">Wed is coldest: -3° / -7°</span></h2>
+              <h2>🧥 Recess gear — Aysar &amp; Adam <span class="cold" id="gear-cold">Coldest day this week</span></h2>
               <div class="gear-row" id="gear-row"></div>
               <div class="gear-note">
                 <div class="gnote">Adam: waterproof mittens only · neckwarmer, no scarf · label everything · mittens go on last</div>
@@ -446,17 +446,9 @@
                 <span class="tico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l1 3h3v15H5V6h3l1-3Z"/><path d="M9 12h6"/></svg></span>
                 <h3>Adam: shots check</h3><p>Adam · Oak Ridge · Ask Nurse Sam — Oct notices</p>
               </div>
-              <div class="tile green">
-                <span class="tico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg></span>
-                <h3>Camp Wonder Dec 16–18 · 2:30–3:20 PM</h3><p>Aysar &amp; Adam · Oak Ridge</p>
-              </div>
               <div class="tile">
                 <span class="tico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5h4v5"/></svg></span>
-                <h3>Winter Break Dec 23–Jan 1</h3><p>Oak Ridge closed · Aysar &amp; Adam home · school resumes Jan 4</p>
-              </div>
-              <div class="tile gold">
-                <span class="tico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5.5L20 9.5l-4 4 1 5.5-5-2.8-5 2.8 1-5.5-4-4 5.5-1L12 3Z"/></svg></span>
-                <h3>Roller skating in PE Dec 15–18 · 1:20–2:10 PM</h3><p>Aysar (1st grade) · Oak Ridge</p>
+                <h3>Winter Break Dec 23–Jan 1</h3><p>Aysar &amp; Adam · Oak Ridge closed · school resumes Mon Jan 4</p>
               </div>
             </div>
           </div>
@@ -490,15 +482,15 @@
           </div>
         </div>
 
-        <footer>Oak Ridge ParentSquare digests Dec 11 & Dec 13, 2026 · Eastview Weekly Announcements Dec 10, 2026 · Karate: Apple Valley National Karate schedule, effective Aug 31, 2026 · <span id="footer-wx">Weather: Open-Meteo forecast for Eagan, checked Fri Dec 11, 2026</span> · Full-screen banner appears after 1 minute untouched · Tap a student card or a day for details</footer>
+        <footer>Oak Ridge / Ms. Kleppe update Dec 17, 2026 · Eastview Weekly Announcements Dec 17, 2026 · District 196 SES reminder Dec 18, 2026 · Karate schedule effective Aug 31, 2026 · <span id="footer-wx">Weather: Open-Meteo live</span> · Full-screen banner appears after 1 minute untouched · Tap a student card or a day for details</footer>
       </div>
 
       <!-- ================= DAY DETAIL ================= -->
       <div id="view-day" class="hidden">
         <div class="backbar">
           <button class="back-btn" type="button" data-back aria-label="Back to dashboard">← BACK</button>
-          <h2 id="d-title">Monday, December 14</h2>
-          <div class="bsub" id="d-sub">School day · Oak Ridge</div>
+          <h2 id="d-title">Monday, December 21</h2>
+          <div class="bsub" id="d-sub">School day</div>
         </div>
         <div class="detail-grid">
           <div class="weather" id="d-weather"></div>
@@ -521,7 +513,7 @@
         <div class="backbar">
           <button class="back-btn" type="button" data-back aria-label="Back to dashboard">← BACK</button>
           <h2 id="wx-title">Weather · Monday</h2>
-          <div class="bsub" id="wx-sub">Eagan, Minnesota · forecast checked Fri Dec 11, 2026 (Open-Meteo)</div>
+          <div class="bsub" id="wx-sub">Eagan, Minnesota · Live weather (Open-Meteo)</div>
         </div>
         <div class="detail-grid">
           <div class="weather" id="wx-big" style="cursor:default"></div>
@@ -566,16 +558,16 @@
 
     </div>
 
-    <!-- Full-screen idle banner: the resting screen — day, Oak Ridge status, live weather, clock. Tap anywhere to dismiss. -->
+    <!-- Full-screen idle banner: the resting screen — day, school status, live weather, clock. Tap anywhere to dismiss. -->
     <div id="view-banner" class="banner-screen is-school hidden" aria-label="Today at a glance — tap anywhere to open the dashboard">
       <div class="bs-dayname" id="bs-dayname">Monday</div>
-      <div class="bs-dateclock"><span id="bs-date">Dec 14</span><span aria-hidden="true">·</span><span id="bs-clock">--:--</span></div>
+      <div class="bs-dateclock"><span id="bs-date">Dec 21</span><span aria-hidden="true">·</span><span id="bs-clock">--:--</span></div>
       <div class="bs-mid">
         <div class="bs-status">
           <span class="bs-ico" id="bs-ico"></span>
           <span>
             <span class="bs-word" id="bs-word">School day</span>
-            <span class="bs-label" id="bs-label">Oak Ridge</span>
+            <span class="bs-label" id="bs-label"></span>
           </span>
         </div>
         <div class="bs-weather">
@@ -627,55 +619,40 @@
         karate: '<svg viewBox="0 0 24 24" ' + S + '><path d="M2 10h20v4H2Z"/><path d="M12 10v4"/><path d="m9.5 14-1.7 6L12 17.2 16.2 20l-1.7-6"/></svg>'
       };
 
-      /* ---------- Week data — Mon Dec 14 – Fri Dec 18, 2026 (weather = Open-Meteo Eagan forecast, checked Fri Dec 11, 2026) ---------- */
+      /* ---------- Week data — Mon Dec 21 – Fri Dec 25, 2026 (weather: live Open-Meteo fetch below) ---------- */
       var DAYS = [
-        { date:"2026-12-14", dow:"Monday", dowShort:"Mon", num:14, kind:"school", status:"School day", sub:"Regular day · Aysar & Adam in class",
+        { date:"2026-12-21", dow:"Monday", dowShort:"Mon", num:21, kind:"school", status:"School day", sub:"Regular day · Aysar & Adam in class",
           wx:{ icon:"cloud", cond:"Cloudy", hi:1, lo:-4, pop:"1%", wind:"W 11 mph", sunrise:"7:42 AM", sunset:"4:32 PM", note:"Mostly dry · small 1% precipitation chance", wear:"Full winter gear — well below freezing" },
-          aysar:"Grade 1 · Ms. Lyons · PE roller skating (Dec 7–18)", adam:"Preschool 4's · Ms. Kleppe · regular day",
-          events:[ {ico:"star", cls:"gold", t:"PE roller skating — Aysar", p:"Skating unit continues · skates & helmets provided at school", who:"Aysar"},
-                   {ico:"backpack", cls:"", t:"School day", p:"Regular school day", who:"Aysar · Adam"},
-                   {ico:"karate", cls:"gold", t:"Karate — White Belt · 4:45 PM", p:"Little Masters (ages 4–7) · National Karate, Apple Valley · 15265 Galaxie Ave", who:"Aysar · Adam"} ],
-          needs:[ {ico:"box", cls:"gold", t:"Camp Wonder supplies — drop off by Wed Dec 16", p:"Crafting/building supplies at the Oak Ridge main office: string, colored beads, shoeboxes, toilet paper/paper towel tubes, bubble wrap, aluminum foil/plastic wrap, plastic shopping bags", who:"Aysar · Adam"},
-                  {ico:"shirt", cls:"", t:"Winter gear — all 5 pieces", p:"Jacket · mittens · hat · boots · snow pants, labeled", who:"Aysar · Adam"},
+          aysar:"Grade 1 · Ms. Lyons · regular day", adam:"Preschool 4's · Ms. Kleppe · regular day",
+          events:[ {ico:"backpack", cls:"", t:"School day", p:"Regular school day", who:"Aysar · Adam"},
+                   {ico:"karate", cls:"gold", t:"Karate — White Belt · 4:45 PM", p:"Little Masters · National Karate, Apple Valley · 15265 Galaxie Ave", who:"Aysar · Adam"} ],
+          needs:[ {ico:"shirt", cls:"", t:"Winter gear — all 5 pieces", p:"Jacket · mittens · hat · boots · snow pants, labeled", who:"Aysar · Adam"},
                   {ico:"cross", cls:"red", t:"Spare clothes in backpack", p:"Pants · shirt · underwear · socks — Nurse Sam", who:"Aysar · Adam"},
                   {ico:"bag", cls:"blue", t:"Check gear at night", p:"Mittens + boots dry by morning? Swap spares if damp", who:"Home"} ] },
-        { date:"2026-12-15", dow:"Tuesday", dowShort:"Tue", num:15, kind:"school", status:"School day", sub:"Regular day · Aysar & Adam in class",
+        { date:"2026-12-22", dow:"Tuesday", dowShort:"Tue", num:22, kind:"school", status:"School day", sub:"Last school day before Winter Break · Aysar & Adam in class",
           wx:{ icon:"cloud", cond:"Cloudy", hi:-4, lo:-6, pop:"1%", wind:"NW 11 mph", sunrise:"7:43 AM", sunset:"4:32 PM", note:"Mostly dry · small 1% precipitation chance", wear:"Full winter gear — well below freezing" },
-          aysar:"Grade 1 · Ms. Lyons · PE roller skating (Dec 7–18)", adam:"Preschool 4's · Ms. Kleppe · regular day",
-          events:[ {ico:"star", cls:"gold", t:"PE roller skating · 1:20–2:10 PM — Aysar", p:"1st grade, Dec 15–18 · Skating unit continues · skates & helmets provided at school", who:"Aysar"},
-                   {ico:"backpack", cls:"", t:"School day", p:"Regular school day", who:"Aysar · Adam"} ],
+          aysar:"Grade 1 · Ms. Lyons · last day before Winter Break", adam:"Preschool 4's · Ms. Kleppe · last day before Winter Break · gear & rest items come home",
+          events:[ {ico:"backpack", cls:"", t:"School day — last day before Winter Break", p:"Regular school day", who:"Aysar · Adam"},
+                   {ico:"bag", cls:"blue", t:"Adam: gear & rest items sent home today", p:"Outdoor gear, shoes and rest-time items come home over Winter Break — bring them back Mon Jan 4", who:"Adam"} ],
           needs:[ {ico:"shirt", cls:"", t:"Winter gear — all 5 pieces", p:"Jacket · mittens · hat · boots · snow pants, labeled", who:"Aysar · Adam"},
-                  {ico:"cross", cls:"red", t:"Spare clothes in backpack", p:"Pants · shirt · underwear · socks — Nurse Sam", who:"Aysar · Adam"},
-                  {ico:"bag", cls:"blue", t:"Check gear at night", p:"Mittens + boots dry by morning? Swap spares if damp", who:"Home"} ] },
-        { date:"2026-12-16", dow:"Wednesday", dowShort:"Wed", num:16, kind:"school", status:"School day", sub:"Regular day · Aysar & Adam in class · Camp Wonder 2:30–3:20 PM",
+                  {ico:"cross", cls:"red", t:"Spare clothes in backpack", p:"Pants · shirt · underwear · socks — Nurse Sam", who:"Aysar · Adam"} ] },
+        { date:"2026-12-23", dow:"Wednesday", dowShort:"Wed", num:23, kind:"off", status:"No school", sub:"Winter Break · Aysar & Adam home",
           wx:{ icon:"cloud", cond:"Cloudy", hi:-3, lo:-7, pop:"20%", wind:"SW 5 mph", sunrise:"7:43 AM", sunset:"4:32 PM", note:"Mostly dry · small 20% precipitation chance", wear:"Full winter gear — well below freezing" },
-          aysar:"Grade 1 · Ms. Lyons · PE roller skating (Dec 7–18) · Camp Wonder 2:30–3:20 PM", adam:"Preschool 4's · Ms. Kleppe · Camp Wonder 2:30–3:20 PM",
-          events:[ {ico:"star", cls:"gold", t:"PE roller skating · 1:20–2:10 PM — Aysar", p:"1st grade, Dec 15–18 · Skating unit continues · skates & helmets provided at school", who:"Aysar"},
-                   {ico:"backpack", cls:"", t:"School day", p:"Regular school day", who:"Aysar · Adam"},
-                   {ico:"star", cls:"gold", t:"Camp Wonder · 2:30–3:20 PM", p:"All-school enrichment at Oak Ridge", who:"Aysar · Adam"},
-                   {ico:"karate", cls:"gold", t:"Karate — White Belt · 5:15 PM", p:"Little Masters (ages 4–7) · National Karate, Apple Valley · 15265 Galaxie Ave", who:"Aysar · Adam"} ],
-          needs:[ {ico:"shirt", cls:"", t:"Winter gear — all 5 pieces", p:"Jacket · mittens · hat · boots · snow pants, labeled", who:"Aysar · Adam"},
-                  {ico:"cross", cls:"red", t:"Spare clothes in backpack", p:"Pants · shirt · underwear · socks — Nurse Sam", who:"Aysar · Adam"},
-                  {ico:"bag", cls:"blue", t:"Check gear at night", p:"Mittens + boots dry by morning? Swap spares if damp", who:"Home"} ] },
-        { date:"2026-12-17", dow:"Thursday", dowShort:"Thu", num:17, kind:"school", status:"School day", sub:"Regular day · Aysar & Adam in class · Camp Wonder 2:30–3:20 PM",
+          aysar:"Grade 1 · NO SCHOOL — Winter Break", adam:"Preschool 4's · NO SCHOOL — Winter Break",
+          events:[ {ico:"home", cls:"red", t:"No school — Winter Break", p:"Winter Break Dec 23–Jan 1 · school resumes Mon Jan 4", who:"Aysar · Adam"},
+                   {ico:"karate", cls:"gold", t:"Karate — White Belt · 5:15 PM", p:"Holiday week — confirm class is on before going · National Karate, Apple Valley", who:"Aysar · Adam"} ],
+          needs:[ {ico:"shirt", cls:"", t:"Playing outside? Full winter gear", p:"Jacket · mittens · hat · boots · snow pants", who:"Home"} ] },
+        { date:"2026-12-24", dow:"Thursday", dowShort:"Thu", num:24, kind:"off", status:"No school", sub:"Winter Break · Aysar & Adam home",
           wx:{ icon:"cloud", cond:"Cloudy", hi:-1, lo:-4, pop:"19%", wind:"WSW 6 mph", sunrise:"7:44 AM", sunset:"4:32 PM", note:"Mostly dry · small 19% precipitation chance", wear:"Full winter gear — well below freezing" },
-          aysar:"Grade 1 · Ms. Lyons · PE roller skating (Dec 7–18) · Camp Wonder 2:30–3:20 PM", adam:"Preschool 4's · Ms. Kleppe · Camp Wonder 2:30–3:20 PM",
-          events:[ {ico:"star", cls:"gold", t:"PE roller skating · 1:20–2:10 PM — Aysar", p:"1st grade, Dec 15–18 · Skating unit continues · skates & helmets provided at school", who:"Aysar"},
-                   {ico:"backpack", cls:"", t:"School day", p:"Regular school day", who:"Aysar · Adam"},
-                   {ico:"star", cls:"gold", t:"Camp Wonder · 2:30–3:20 PM", p:"All-school enrichment at Oak Ridge", who:"Aysar · Adam"},
-                   {ico:"karate", cls:"gold", t:"Karate — White Belt · 5:45 PM", p:"Little Masters (ages 4–7) · National Karate, Apple Valley · 15265 Galaxie Ave", who:"Aysar · Adam"} ],
-          needs:[ {ico:"shirt", cls:"", t:"Winter gear — all 5 pieces", p:"Jacket · mittens · hat · boots · snow pants, labeled", who:"Aysar · Adam"},
-                  {ico:"cross", cls:"red", t:"Spare clothes in backpack", p:"Pants · shirt · underwear · socks — Nurse Sam", who:"Aysar · Adam"},
-                  {ico:"bag", cls:"blue", t:"Check gear at night", p:"Mittens + boots dry by morning? Swap spares if damp", who:"Home"} ] },
-        { date:"2026-12-18", dow:"Friday", dowShort:"Fri", num:18, kind:"school", status:"School day", sub:"Regular day · Aysar & Adam in class · Camp Wonder 2:30–3:20 PM",
+          aysar:"Grade 1 · NO SCHOOL — Winter Break", adam:"Preschool 4's · NO SCHOOL — Winter Break",
+          events:[ {ico:"home", cls:"red", t:"No school — Winter Break", p:"Winter Break Dec 23–Jan 1 · school resumes Mon Jan 4", who:"Aysar · Adam"},
+                   {ico:"karate", cls:"gold", t:"Karate — White Belt · 5:45 PM", p:"Holiday week — confirm class is on before going · National Karate, Apple Valley", who:"Aysar · Adam"} ],
+          needs:[ {ico:"shirt", cls:"", t:"Playing outside? Full winter gear", p:"Jacket · mittens · hat · boots · snow pants", who:"Home"} ] },
+        { date:"2026-12-25", dow:"Friday", dowShort:"Fri", num:25, kind:"off", status:"No school", sub:"Winter Break · Aysar & Adam home",
           wx:{ icon:"cloud", cond:"Cloudy", hi:2, lo:-4, pop:"2%", wind:"S 12 mph", sunrise:"7:45 AM", sunset:"4:33 PM", note:"Mostly dry · small 2% precipitation chance", wear:"Full winter gear — well below freezing" },
-          aysar:"Grade 1 · Ms. Lyons · PE roller skating last day (Dec 7–18) · Camp Wonder 2:30–3:20 PM", adam:"Preschool 4's · Ms. Kleppe · Camp Wonder 2:30–3:20 PM",
-          events:[ {ico:"star", cls:"gold", t:"PE roller skating · 1:20–2:10 PM — last day — Aysar", p:"1st grade, Dec 15–18 · Skating unit ends today · skates & helmets provided at school · own skates or helmet may come, clearly labeled", who:"Aysar"},
-                   {ico:"backpack", cls:"", t:"School day", p:"Regular school day", who:"Aysar · Adam"},
-                   {ico:"star", cls:"gold", t:"Camp Wonder · 2:30–3:20 PM", p:"All-school enrichment at Oak Ridge", who:"Aysar · Adam"} ],
-          needs:[ {ico:"shirt", cls:"", t:"Winter gear — all 5 pieces", p:"Jacket · mittens · hat · boots · snow pants, labeled", who:"Aysar · Adam"},
-                  {ico:"cross", cls:"red", t:"Spare clothes in backpack", p:"Pants · shirt · underwear · socks — Nurse Sam", who:"Aysar · Adam"},
-                  {ico:"bag", cls:"blue", t:"Check gear at night", p:"Mittens + boots dry by morning? Swap spares if damp", who:"Home"} ] }
+          aysar:"Grade 1 · NO SCHOOL — Winter Break", adam:"Preschool 4's · NO SCHOOL — Winter Break",
+          events:[ {ico:"home", cls:"red", t:"No school — Winter Break", p:"Winter Break Dec 23–Jan 1 · school resumes Mon Jan 4", who:"Aysar · Adam"} ],
+          needs:[ {ico:"shirt", cls:"", t:"Playing outside? Full winter gear", p:"Jacket · mittens · hat · boots · snow pants", who:"Home"} ] }
       ];
       /* Daily feels-like range + rain/snow amounts start empty: only the live Open-Meteo
          fetch below fills them. The offline fallback keeps the temperatures/conditions
@@ -692,19 +669,17 @@
         aysar:{ name:"Aysar", meta:"Oak Ridge Elementary · Grade 1 · Ms. Lyons' class", always:[
           {ico:"karate", cls:"gold", t:"Karate — White Belt · Little Masters", p:"Mon 4:45 PM · Wed 5:15 PM · Thu 5:45 PM · Sat 9:45 AM · National Karate, Apple Valley · 15265 Galaxie Ave", who:"Karate"},
           {ico:"shirt", cls:"", t:"Standard gear list", p:"Same 5 pieces as the main list — no preschool extras", who:"Gear"},
-          {ico:"star", cls:"gold", t:"PE roller skating Dec 7–18", p:"Skates & helmets provided at school · own skates or helmet may come, clearly labeled with his name", who:"Class"},
           {ico:"cross", cls:"red", t:"Spare clothes in backpack", p:"Pants · shirt · underwear · socks — Nurse Sam", who:"Nurse"},
-          {ico:"cal", cls:"", t:"Winter Break coming up — no school Dec 23–Jan 1", p:"Oak Ridge: no school Dec 23–Jan 1 (Winter Break) · school resumes Mon Jan 4", who:"Oak Ridge"} ] },
+          {ico:"cal", cls:"", t:"Winter Break — no school Dec 23–Jan 1", p:"Oak Ridge closed for Winter Break · school resumes Mon Jan 4, 2027", who:"Oak Ridge"} ] },
         adam:{ name:"Adam", meta:"Oak Ridge Elementary · Preschool 4's · Ms. Kleppe's class", always:[
           {ico:"karate", cls:"gold", t:"Karate — White Belt · Little Masters", p:"Mon 4:45 PM · Wed 5:15 PM · Thu 5:45 PM · Sat 9:45 AM · National Karate, Apple Valley · 15265 Galaxie Ave", who:"Karate"},
-          {ico:"backpack", cls:"blue", t:"Check Adam's backpack daily (Ms. Kleppe, Dec 11)", p:"Check his backpack daily and remove unnecessary items and extra sweatshirts. Toys and books from home stay home — show-and-tell is coming in January.", who:"Gear"},
-          {ico:"snow", cls:"blue", t:"Preschool weather closings & delays (District 196, Dec 15)", p:"Delayed Start = ALL Preschool classes cancelled that day. No e-learning on Snow/Cold Days 1–2 or delayed-start cancellations. Snow/Cold Days 3–7: e-learning at home with choice board activities, no live instruction. A paper choice board is sent home this week — keep it in a safe place for an e-learning day.", who:"Preschool"},
+          {ico:"snow", cls:"blue", t:"Preschool weather closings & delays (District 196)", p:"Delayed Start = ALL Preschool classes cancelled that day. No e-learning on Snow/Cold Days 1–2 or delayed-start cancellations. Snow/Cold Days 3–7: e-learning at home with choice board activities, no live instruction. Keep the paper choice board sent home in a safe place for an e-learning day.", who:"Preschool"},
           {ico:"mitten", cls:"blue", t:"Waterproof mittens only", p:"No knit gloves · neckwarmer instead of a scarf", who:"Gear"},
           {ico:"star", cls:"gold", t:"Dressing order practice", p:"Snow pants → coat → neckwarmer → hat → boots → mittens last", who:"Home"},
           {ico:"check", cls:"", t:"Label everything", p:"Every piece, including each mitten, with his name", who:"Gear"},
           {ico:"shield", cls:"red", t:"Immunization records — check", p:"Oct notices said shots were missing (final notice Oct 14, clinic options Oct 18). Check with Nurse Sam before it becomes an exclusion notice", who:"Office"},
           {ico:"cross", cls:"red", t:"Spare clothes in backpack", p:"Pants · shirt · underwear · socks — Nurse Sam", who:"Nurse"},
-          {ico:"cal", cls:"", t:"Winter Break coming up — no school Dec 23–Jan 1", p:"Oak Ridge: no school Dec 23–Jan 1 (Winter Break) · school resumes Mon Jan 4", who:"Oak Ridge"} ] }
+          {ico:"cal", cls:"", t:"Winter Break — no school Dec 23–Jan 1", p:"Oak Ridge closed for Winter Break · school resumes Mon Jan 4, 2027 · bring outdoor gear, shoes and rest-time items back Jan 4", who:"Oak Ridge"} ] }
       };
 
       /* ---------- Family panel data ----------
@@ -725,7 +700,8 @@
          exception strip, and the day views read her status from her own data.
          Source: Eastview mail Nov 23–24, 2026 — District 196 Health Services
          (MMR notice), registrar Jessica Kinnard, and nurse Casey Gawler;
-         Eastview Weekly Announcements Dec 10, 2026. */
+         Eastview Weekly Announcements Dec 17, 2026; District 196 SES
+         reminder Dec 18, 2026. */
       var ILHAN = {
         facts: [
           { ico:"school", cls:"blue", t:"Enrolling at Eastview · 2026–27", p:"Enrollment still in progress · Registrar: Jessica Kinnard", who:"Eastview" },
@@ -733,20 +709,17 @@
           { ico:"bus", cls:"gold", t:"Morning bus — Bus 307", p:"Pickup 7:03am · Cinnamon Ridge Cir", who:"Bus" }
         ],
         updates: [
-          { ico:"cal", cls:"gold", date:"2026-12-18", t:"SES priority application deadline — Fri Dec 18, 2026", p:"School of Environmental Studies priority application deadline is Fri Dec 18, 2026 (District 196 pages disagree — Dec 18 vs Dec 22; treat Dec 18 as the real deadline). Whether Ilhan wants SES or to stay at Eastview is still to be decided with her.", who:"Eastview" },
-          { ico:"cal", cls:"gold", date:"2026-12-22", t:"SES priority application reminder — District 196 also says Tue Dec 22, 2026", p:"ParentSquare reminder Fri Dec 18, 2026 from Lauren Haisting, District 196: the priority application deadline for current 10th graders for SES (School of Environmental Studies) is Tuesday, December 22, 2026. This conflicts with the Dec 18 date above — District 196 sources still disagree, so treat Fri Dec 18, 2026 as the real deadline to act on.", who:"Eastview" },
-          { ico:"check", cls:"", t:"Cafeteria incident — resolved", p:"Counselor Ms. Fisher apologized and spoke with the cafeteria staff supervisor, who will talk to her team.", who:"Eastview" },
-          { ico:"check", cls:"", t:"Lunch: a 2nd entree is possible with money in her account", p:"Counselor Ms. Fisher wrote Dec 9, 2026: the first entree is free, and Ilhan can have a second entree (two slices) if she has money in her lunch account — add funds at PayPAMS if you want her to have that option. Fisher is also connecting Ilhan with her 5th-hour teacher and the lunch supervisor.", who:"Eastview" },
+          { ico:"cal", cls:"gold", date:"2026-12-22", t:"SES priority application deadline — Tue Dec 22, 2026", p:"School of Environmental Studies (SES) priority application deadline is Tuesday, December 22, 2026. The application takes about 5 minutes. (District 196 ParentSquare reminder Dec 18, 2026.)", who:"Eastview" },
+          { ico:"cal", cls:"", date:"2026-12-23", endDate:"2027-01-01", reason:"Winter Break", t:"Winter Break — no school Dec 23–Jan 1", p:"Eastview closed for Winter Break Dec 23, 2026 – Jan 1, 2027. Coming up: no school Fri Jan 8, 2027 (Data Analysis Day), Mon Jan 18 (MLK Day) and Fri Jan 22 (Staff Planning & Learning Day).", who:"Eastview" },
           { ico:"cross", cls:"red", t:"Pork allergy — special diet statement", p:"Eastview nurse Casey Gawler wrote Nov 24, 2026: if Ilhan's pork allergy is a medical allergy, download and return the District 196 special diet statement to the nurses and nutrition services. If it is a religious preference, no medical statement is needed.", who:"Eastview" },
           { ico:"moon", cls:"blue", t:"Prayer pass & quiet prayer spaces", p:"Eastview is setting up a prayer pass and quiet prayer spaces for Ilhan (registrar Jessica Kinnard, Nov 24, 2026).", who:"Eastview" },
-          { ico:"shield", cls:"red", t:"MMR vaccine — not up to date", p:"District 196 Health Services wrote Nov 23, 2026: Ilhan is not up to date on her MMR vaccine. MMR is required for school; if she is exposed to measles she may have to stay home from school for up to 21 days. There have been 186 measles cases in Minnesota since mid-September, including at least one in Dakota County. Action: check Ilhan's MMR doses with her health care provider or the school nurse, or book the vaccine at the Dakota County Immunization Clinic (952-891-7999).", who:"Eastview" },
-          { ico:"cal", cls:"", t:"Winter Break coming up — no school Dec 23–Jan 1", p:"Eastview Weekly Announcements Dec 10, 2026: no school Dec 23–Jan 1 (Winter Break). Also no school Jan 8 (Data Analysis Day), Jan 18 (MLK Jr. Day) and Jan 22 (Staff Planning & Learning Day).", who:"Eastview" }
+          { ico:"shield", cls:"red", t:"MMR vaccine — not up to date", p:"District 196 Health Services wrote Nov 23, 2026: Ilhan is not up to date on her MMR vaccine. MMR is required for school; if she is exposed to measles she may have to stay home from school for up to 21 days. There have been 186 measles cases in Minnesota since mid-September, including at least one in Dakota County. Action: check Ilhan's MMR doses with her health care provider or the school nurse, or book the vaccine at the Dakota County Immunization Clinic (952-891-7999).", who:"Eastview" }
         ]
       };
       /* Ilhan's own NO-SCHOOL item for a given date (dated update carrying a
          `reason`), or null. Dated updates without a reason are school-day
          events (e.g. the SES application deadline), not days off. */
-      function ilhanDay(ds){ for(var ii=0;ii<ILHAN.updates.length;ii++){ if(ILHAN.updates[ii].date===ds && ILHAN.updates[ii].reason) return ILHAN.updates[ii]; } return null; }
+      function ilhanDay(ds){ for(var ii=0;ii<ILHAN.updates.length;ii++){ var u=ILHAN.updates[ii]; if(u.reason && u.date && u.date<=ds && (!u.endDate || ds<=u.endDate)) return u; } return null; }
       /* Ilhan's own school-day event for a given date (dated, no reason), or null */
       function ilhanEvent(ds){ for(var ei=0;ei<ILHAN.updates.length;ei++){ if(ILHAN.updates[ei].date===ds && !ILHAN.updates[ei].reason) return ILHAN.updates[ei]; } return null; }
 
@@ -800,7 +773,7 @@
         return parts.length ? parts.join(" · ") : "No rain or snow";
       }
       function weatherHTML(d, big){
-        if(!d.wx){ return '<span class="w-loc">Eagan, MN</span><span class="w-main"><span class="w-temp" style="font-size:2rem">—</span></span><span class="w-cond" style="display:block">No forecast on this page</span><span class="w-feels">This date is past the Dec 14–Dec 18 forecast week</span>'; }
+        if(!d.wx){ return '<span class="w-loc">Eagan, MN</span><span class="w-main"><span class="w-temp" style="font-size:2rem">—</span></span><span class="w-cond" style="display:block">No forecast on this page</span><span class="w-feels">This date is outside the Dec 21–Dec 25 forecast week</span>'; }
         var w=d.wx;
         var pItem=precipItem(w);
         return '<span class="w-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg> Eagan, MN <span class="w-day">· '+d.dow+'</span></span>'
@@ -826,7 +799,7 @@
           html += '<button type="button" role="listitem" class="day-btn '+(d.kind==="off"?"off":(d.kind==="event"?"event":""))+(d.date===selected.date?" selected":"")+(d.date===t?" today":"")+'" data-day="'+d.date+'" aria-label="Open '+d.dow+' '+monthFull(d)+' '+d.num+'">'
             + '<span class="dow">'+d.dowShort+'</span><span class="dnum">'+d.num+'</span>'
             + '<span class="dico">'+dayIcon(d)+'</span><span class="dlab">'+dayLabel(d)+'</span>'
-            + '<span class="ddots"><span class="ddot ay">Ay</span><span class="ddot ad">Ad</span></span><span class="dschool">Oak Ridge</span>'
+            + '<span class="ddots"><span class="ddot ay">Ay</span><span class="ddot ad">Ad</span><span class="ddot il">Il</span></span>'
             + (withTemp && d.wx ? '<span class="dtemp">'+d.wx.hi+'° / '+d.wx.lo+'°</span>' : '')
             + (d.date===t ? '<span class="today-tag">Today</span>' : '')
             + '</button>';
@@ -940,9 +913,7 @@
         /* Ilhan's line comes from her own Eastview data for this day */
         var dIl = ilhanDay(d.date);
         var dIlEv = ilhanEvent(d.date);
-        document.getElementById("d-sub").textContent = d.status + " · " + d.sub + ((dIl || dIlEv)
-          ? " · Oak Ridge items below are Aysar & Adam's · Ilhan's Eastview item is on her card"
-          : " · Oak Ridge items below are Aysar & Adam's — Ilhan (Eastview) has no items this day");
+        document.getElementById("d-sub").textContent = d.status + " · " + d.sub;
         document.getElementById("d-aysar-line").textContent = d.aysar;
         document.getElementById("d-adam-line").textContent = d.adam;
         document.getElementById("d-ilhan-line").textContent = dIl
@@ -1028,7 +999,7 @@
       var ilhanBtns=document.querySelectorAll("[data-ilhan]");
       for(var i2=0;i2<ilhanBtns.length;i2++){ ilhanBtns[i2].addEventListener("click", openIlhan); }
 
-      /* ---------- Always-on status banner (Oak Ridge status for the real today) ---------- */
+      /* ---------- Always-on status banner (school status for the real today) ---------- */
       function shortDateOf(d){
         var months=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
         var parts=d.date.split("-");
@@ -1043,22 +1014,22 @@
         if(dow===0 || dow===6){
           word="WEEKEND"; cls="is-weekend"; ico=ICO.home;
           var nd=nextShown();
-          label = nd ? "Next school day: " + shortDateOf(nd) + " — " + statusWord(nd) + " · Oak Ridge" : "Oak Ridge";
+          label = nd ? "Next school day: " + shortDateOf(nd) + " — " + statusWord(nd) : "";
         } else if(today){
           word=statusWord(today);
           cls = today.kind==="off" ? "is-off" : "is-school";
           ico = today.kind==="off" ? ICO.home : ICO.school;
-          label="Oak Ridge";
+          label="";
         } else {
           var nd2=nextShown();
           if(nd2){
             word=statusWord(nd2);
             cls = nd2.kind==="off" ? "is-off" : "is-school";
             ico = nd2.kind==="off" ? ICO.home : ICO.school;
-            label="Next school day: " + shortDateOf(nd2) + " · Oak Ridge";
+            label="Next school day: " + shortDateOf(nd2);
           } else {
             word="COMING SOON"; cls="is-weekend"; ico=ICO.cal;
-            label="Next week is posted Friday night · Oak Ridge";
+            label="Next week is posted Friday night";
           }
         }
         return { word:word, label:label, cls:cls, ico:ico };
@@ -1077,7 +1048,7 @@
         document.getElementById("sb-label").textContent = info.label;
       }
 
-      /* ---------- Full-screen idle banner (day · Oak Ridge status · live weather · clock) ---------- */
+      /* ---------- Full-screen idle banner (day · school status · live weather · clock) ---------- */
       function renderFullBanner(){
         var el=document.getElementById("view-banner"); if(!el) return;
         var wasHidden=el.classList.contains("hidden");
@@ -1213,11 +1184,11 @@
       }
       function setLiveLabel(){
         var el=document.getElementById("w-live-label");
-        if(el){ el.textContent = LIVE.ok ? "Live weather · Eagan · updated " + fmtClock(LIVE.updatedAt) : "Last-known weather · Eagan · snapshot checked Fri Dec 11, 2026"; }
+        if(el){ el.textContent = LIVE.ok ? "Live weather · Eagan · updated " + fmtClock(LIVE.updatedAt) : "Last-known weather · Eagan"; }
         var sub=document.getElementById("wx-sub");
-        if(sub){ sub.textContent = "Eagan, Minnesota · " + (LIVE.ok ? "Live weather · updated " + fmtClock(LIVE.updatedAt) + " (Open-Meteo)" : "Last-known values · snapshot checked Fri Dec 11, 2026 (Open-Meteo)"); }
+        if(sub){ sub.textContent = "Eagan, Minnesota · " + (LIVE.ok ? "Live weather · updated " + fmtClock(LIVE.updatedAt) + " (Open-Meteo)" : "Last-known values (Open-Meteo)"); }
         var fw=document.getElementById("footer-wx");
-        if(fw){ fw.textContent = LIVE.ok ? "Weather: live for Eagan (Open-Meteo) · updated " + fmtClock(LIVE.updatedAt) : "Weather: last-known snapshot for Eagan, checked Fri Dec 11, 2026 (Open-Meteo)"; }
+        if(fw){ fw.textContent = LIVE.ok ? "Weather: live for Eagan (Open-Meteo) · updated " + fmtClock(LIVE.updatedAt) : "Weather: last-known values for Eagan (Open-Meteo)"; }
       }
       function applyLive(data){
         try{
@@ -1258,7 +1229,7 @@
       }
       function fetchWeather(){
         if(typeof fetch!=="function"){ setLiveLabel(); return; }
-        var url="https://api.open-meteo.com/v1/forecast?latitude=44.8045&longitude=-93.1666&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,wind_direction_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,apparent_temperature_max,apparent_temperature_min,sunrise,sunset,precipitation_probability_max,rain_sum,snowfall_sum,wind_speed_10m_max,wind_direction_10m_dominant&temperature_unit=celsius&wind_speed_unit=mph&timezone=America%2FChicago&start_date=2026-12-14&end_date=2026-12-18";
+        var url="https://api.open-meteo.com/v1/forecast?latitude=44.8045&longitude=-93.1666&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,wind_direction_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,apparent_temperature_max,apparent_temperature_min,sunrise,sunset,precipitation_probability_max,rain_sum,snowfall_sum,wind_speed_10m_max,wind_direction_10m_dominant&temperature_unit=celsius&wind_speed_unit=mph&timezone=America%2FChicago&start_date=2026-12-21&end_date=2026-12-25";
         fetch(url).then(function(r){ if(!r.ok){ throw new Error("weather " + r.status); } return r.json(); })
           .then(applyLive)
           .catch(function(){ LIVE.ok=false; setLiveLabel(); });
